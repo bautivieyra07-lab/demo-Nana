@@ -1,0 +1,6 @@
+# Florería Nana — DEMO en revisión. No indexar hasta aprobación del cliente.
+# En producción: cambiar a "Allow: /" y poner <meta robots> en "index, follow".
+User-agent: *
+Disallow: /
+
+Sitemap: https://floreria-nana-demo.vercel.app/sitemap.xml
